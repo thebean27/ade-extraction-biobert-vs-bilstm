@@ -28,6 +28,5 @@ BioBERT's advantage is largest on the Adverse Event entity type — the harder, 
 
 ## Repository contents
 
-SI630_project_code.ipynb contains the full pipeline: data loading, BIO tagging, both BiLSTM models, both BioBERT fine-tuning runs, and evaluation (seqeval for NER, scikit-learn for RE). report.pdf is the accompanying written report with full methodology, error analysis, and discussion.
-
+SI630_project_code.ipynb contains the full pipeline: data loading, BIO tagging, both BiLSTM models, both BioBERT fine-tuning runs, and evaluation (seqeval for NER, scikit-learn for RE). SI630_Final_Report.pdf is the accompanying written report with full methodology, error analysis, and discussion.
 Trained model checkpoints, Weights & Biases logs, and TensorBoard event files from the original training runs are not included here — they're large (400MB+ per checkpoint) and not needed to read or rerun the pipeline; BioBERT fine-tuning from the notebook reproduces them in a few minutes on a single GPU.
